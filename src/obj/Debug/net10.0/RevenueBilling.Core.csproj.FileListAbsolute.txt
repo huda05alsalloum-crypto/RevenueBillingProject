@@ -1,0 +1,11 @@
+C:\Users\HP\RevenueBillingProject\src\bin\Debug\net10.0\RevenueBilling.Core.deps.json
+C:\Users\HP\RevenueBillingProject\src\bin\Debug\net10.0\RevenueBilling.Core.dll
+C:\Users\HP\RevenueBillingProject\src\bin\Debug\net10.0\RevenueBilling.Core.pdb
+C:\Users\HP\RevenueBillingProject\src\obj\Debug\net10.0\RevenueBilling.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\RevenueBillingProject\src\obj\Debug\net10.0\RevenueBilling.Core.AssemblyInfoInputs.cache
+C:\Users\HP\RevenueBillingProject\src\obj\Debug\net10.0\RevenueBilling.Core.AssemblyInfo.cs
+C:\Users\HP\RevenueBillingProject\src\obj\Debug\net10.0\RevenueBilling.Core.csproj.CoreCompileInputs.cache
+C:\Users\HP\RevenueBillingProject\src\obj\Debug\net10.0\RevenueBilling.Core.dll
+C:\Users\HP\RevenueBillingProject\src\obj\Debug\net10.0\refint\RevenueBilling.Core.dll
+C:\Users\HP\RevenueBillingProject\src\obj\Debug\net10.0\RevenueBilling.Core.pdb
+C:\Users\HP\RevenueBillingProject\src\obj\Debug\net10.0\ref\RevenueBilling.Core.dll
